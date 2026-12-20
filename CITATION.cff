@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. The underlying survey data must be cited separately (see references/README.md)."
+title: "Immunisation Equity, Zero-Dose Children and Geographical Disparities in Nigeria: A Data-Driven Analysis Using the 2021 MICS/NICS"
+type: software
+authors:
+  - given-names: Fortune
+    family-names: Ireotoi
+repository-code: "https://github.com/irefortune4life-art/nigeria-immunisation-equity-2021"
+abstract: "Methods, code and documentation for a survey-weighted analysis of childhood immunisation coverage, zero-dose children and Penta1-to-Penta3 dropout in Nigeria, using the 2021 Multiple Indicator Cluster Survey / National Immunization Coverage Survey (MICS/NICS), with a seven-page Power BI dashboard. No survey data are included."
+keywords:
+  - immunisation
+  - zero-dose children
+  - vaccination coverage
+  - health equity
+  - Nigeria
+  - MICS
+  - survey statistics
+  - Power BI

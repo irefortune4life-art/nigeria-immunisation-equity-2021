@@ -1,0 +1,43 @@
+# --- Survey microdata and archives: NEVER commit (redistribution prohibited) ---
+*.sav
+*.por
+*.dta
+*.sas7bdat
+*.zip
+*.7z
+*.rar
+data/
+data_raw/
+data_work/
+data_working/
+
+# --- Derived results awaiting publication permission ---
+outputs/
+*.xlsx
+*.xls
+*.csv
+
+# --- Power BI local and cached content ---
+*.pbix
+*.abf
+**/.pbi/
+*.pbip
+
+# --- Third-party documents and software ---
+docs_reference/
+reference_software/
+*.pdf
+
+# --- Python environments and caches ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- Working material ---
+backups/
+*_before_*.md
+*.tmp
+*.log
+.env
+*.key
