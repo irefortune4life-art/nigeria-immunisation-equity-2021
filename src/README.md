@@ -5,7 +5,7 @@
 This is the code written for this project.
 - **Data:** it needs the Nigeria MICS6/NICS 2021 microdata, which are **not included**; request them from https://mics.unicef.org.
 - **Usage:** each script states its usage in its opening comment and takes its input/output folders as arguments. Run with `python -I`.
-- **Withheld:** some dashboard page-building and validation scripts, whose text contains derived results awaiting publication permission.
+- **Not included:** some dashboard page-building and validation scripts. See [reproducibility](../docs/10_reproducibility.md).
 - **Published values in the code:** `analysis/13_tc11_benchmark.py`, `analysis/14_build_tc11_workbook.py` and `analysis/16_phase5_cohort_24_35.py` contain values **copied from the published survey report** for benchmarking: the TC.1.1 percentages (12–23 and 24–35 months; vaccination records, mother's report, either) and the table's "Number of children" row. They are reproduced from, and must be cited as: National Bureau of Statistics (NBS) and United Nations Children's Fund (UNICEF). August, 2022. *Multiple Indicator Cluster Survey 2021, Survey Findings Report.* Abuja, Nigeria: National Bureau of Statistics and United Nations Children's Fund. Table TC.1.1, "Vaccinations in the first years of life", report page 172 (PDF page 187). They are not results of this project.
 
 ## `analysis/`: data intake, benchmarking, validation and equity analysis

@@ -22,9 +22,20 @@ The survey datasets are made available for legitimate research on condition of:
 - To reproduce the analysis, request the data yourself from https://mics.unicef.org.
 
 ## Derived results
-- **Not yet published here:** derived aggregate estimates, tables, dashboard screenshots and the interactive dashboard.
-- **Why:** the published terms do not say explicitly whether such derived outputs may be published in an online portfolio. Written clarification has been requested from the data provider.
-- **If it is confirmed:** those materials will be added, with the required citation.
+- **Guidance received:** the published terms do not say explicitly whether derived outputs may appear in an online portfolio, so written clarification was requested. In December 2026 the UNICEF MICS programme confirmed in writing that publishing aggregate estimates derived from the microdata, including in a public portfolio, GitHub repository, interactive dashboard or social media, is consistent with the intended use of MICS data.
+- **Conditions:** the terms of use must be respected and the microdata must not be redistributed.
+- **Not an endorsement:** the guidance concerns data use. It is not a review or approval of this analysis, which is not an official NBS or UNICEF product.
+
+**How the recommended safeguards are applied here:**
+
+| Recommendation | In this repository |
+|---|---|
+| Suppress estimates based on fewer than 25 unweighted observations | Suppressed in all tables and in the dashboard |
+| Flag estimates based on 25–49 unweighted observations | Flagged. One published estimate falls in this range: dropout in Sokoto |
+| Confidence intervals account for the complex survey design | Yes; see [methodology](04_methodology.md) |
+| No disclosure of individual-level information | Aggregates only. Very small unknown-status counts, exact state dropout sample sizes and cluster-level details are left out of the tables |
+
+**Published here:** [findings and aggregate tables](../results/README.md) and [dashboard screenshots](../dashboard/README.md). The interactive dashboard file is not included.
 
 ## Secondary sources (cited, not redistributed)
 - NBS & UNICEF (2022), *Multiple Indicator Cluster Survey 2021, Survey Findings Report*. Published benchmark tables and methods.

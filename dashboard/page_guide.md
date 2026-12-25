@@ -2,7 +2,7 @@
 
 [← Dashboard overview](README.md) · [User guide](../docs/07_dashboard_user_guide.md)
 
-This guide describes each of the seven pages of the actual dashboard. Numerical values are not reproduced here (see [data permissions](../docs/03_data_sources_and_permissions.md)).
+This guide describes each of the seven pages of the actual dashboard. For the values, see the [screenshots](README.md#screenshots) and the [findings](../results/README.md).
 
 Every page carries:
 - a notice that the data are from the 2021 survey and are not current coverage;

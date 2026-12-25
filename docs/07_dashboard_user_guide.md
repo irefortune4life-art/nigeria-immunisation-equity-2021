@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md) · [Page-by-page guide](../dashboard/page_guide.md)
 
-This guide explains how to read the seven-page Power BI dashboard. Screenshots and an interactive version will be added only after publication permission is confirmed.
+This guide explains how to read the seven-page Power BI dashboard. Screenshots of all seven pages are in the [dashboard overview](../dashboard/README.md). The interactive file is not included, so the notes on selectors and clicking describe the original Power BI version.
 
 ## Four rules for every page
 1. **The data are from 2021.** They describe the survey period, not current coverage.

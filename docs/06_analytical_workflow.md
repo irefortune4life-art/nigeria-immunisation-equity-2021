@@ -16,7 +16,7 @@ The project ran in stages. Each stage had written specifications, validation che
 
 ## Code map
 - **Stages 3–6:** the scripts in [`src/analysis/`](../src/README.md).
-- **Stage 7:** data, model and QA scripts in [`src/dashboard/`](../src/README.md). Some are withheld; see [reproducibility](10_reproducibility.md).
+- **Stage 7:** data, model and QA scripts in [`src/dashboard/`](../src/README.md). Some are not included; see [reproducibility](10_reproducibility.md).
 
 ## Principles applied throughout
 - **Data handling:** read-only access to the original data, with checksums recorded; aggregate outputs only.

@@ -1,0 +1,61 @@
+dimension,group,category,age_group,unweighted_n,estimate_pct,ci95_lower_pct,ci95_upper_pct,precision_status
+National,Nigeria,Zero-dose (no Penta1),12-23 months,5582,29.7,27.5,32.0,No precision flag
+National,Nigeria,"Penta1 received, Penta3 not received",12-23 months,5582,13.7,12.5,15.1,No precision flag
+National,Nigeria,Penta1 and Penta3 received,12-23 months,5582,56.6,54.2,58.9,No precision flag
+Geopolitical zone,North Central,Zero-dose (no Penta1),12-23 months,1144,24.8,20.1,30.1,No precision flag
+Geopolitical zone,North Central,"Penta1 received, Penta3 not received",12-23 months,1144,18.2,15.4,21.4,No precision flag
+Geopolitical zone,North Central,Penta1 and Penta3 received,12-23 months,1144,57.0,52.1,61.8,No precision flag
+Geopolitical zone,North East,Zero-dose (no Penta1),12-23 months,1285,41.3,35.8,47.0,No precision flag
+Geopolitical zone,North East,"Penta1 received, Penta3 not received",12-23 months,1285,17.0,13.8,20.8,No precision flag
+Geopolitical zone,North East,Penta1 and Penta3 received,12-23 months,1285,41.7,36.7,46.8,No precision flag
+Geopolitical zone,North West,Zero-dose (no Penta1),12-23 months,1434,44.5,40.4,48.6,No precision flag
+Geopolitical zone,North West,"Penta1 received, Penta3 not received",12-23 months,1434,12.6,10.5,15.0,No precision flag
+Geopolitical zone,North West,Penta1 and Penta3 received,12-23 months,1434,42.9,39.0,47.0,No precision flag
+Geopolitical zone,South East,Zero-dose (no Penta1),12-23 months,462,6.9,3.2,14.5,Interpret with caution: CAUTION: RSE>30%
+Geopolitical zone,South East,"Penta1 received, Penta3 not received",12-23 months,462,6.8,3.9,11.5,No precision flag
+Geopolitical zone,South East,Penta1 and Penta3 received,12-23 months,462,86.3,78.1,91.7,No precision flag
+Geopolitical zone,South South,Zero-dose (no Penta1),12-23 months,595,12.9,9.4,17.3,No precision flag
+Geopolitical zone,South South,"Penta1 received, Penta3 not received",12-23 months,595,11.9,9.1,15.5,No precision flag
+Geopolitical zone,South South,Penta1 and Penta3 received,12-23 months,595,75.2,70.1,79.7,No precision flag
+Geopolitical zone,South West,Zero-dose (no Penta1),12-23 months,662,17.2,13.1,22.2,No precision flag
+Geopolitical zone,South West,"Penta1 received, Penta3 not received",12-23 months,662,13.6,10.8,16.9,No precision flag
+Geopolitical zone,South West,Penta1 and Penta3 received,12-23 months,662,69.3,64.1,74.0,No precision flag
+Urban/rural residence,Urban,Zero-dose (no Penta1),12-23 months,1617,15.9,13.0,19.4,No precision flag
+Urban/rural residence,Urban,"Penta1 received, Penta3 not received",12-23 months,1617,11.4,9.5,13.6,No precision flag
+Urban/rural residence,Urban,Penta1 and Penta3 received,12-23 months,1617,72.7,68.7,76.4,No precision flag
+Urban/rural residence,Rural,Zero-dose (no Penta1),12-23 months,3965,37.5,34.8,40.2,No precision flag
+Urban/rural residence,Rural,"Penta1 received, Penta3 not received",12-23 months,3965,15.1,13.6,16.7,No precision flag
+Urban/rural residence,Rural,Penta1 and Penta3 received,12-23 months,3965,47.4,44.9,50.0,No precision flag
+Household wealth quintile,Poorest,Zero-dose (no Penta1),12-23 months,1508,48.5,44.3,52.7,No precision flag
+Household wealth quintile,Poorest,"Penta1 received, Penta3 not received",12-23 months,1508,12.9,10.7,15.5,No precision flag
+Household wealth quintile,Poorest,Penta1 and Penta3 received,12-23 months,1508,38.6,34.6,42.7,No precision flag
+Household wealth quintile,Second,Zero-dose (no Penta1),12-23 months,1382,39.7,35.8,43.8,No precision flag
+Household wealth quintile,Second,"Penta1 received, Penta3 not received",12-23 months,1382,16.2,13.8,18.9,No precision flag
+Household wealth quintile,Second,Penta1 and Penta3 received,12-23 months,1382,44.1,40.3,47.8,No precision flag
+Household wealth quintile,Middle,Zero-dose (no Penta1),12-23 months,1168,25.7,22.3,29.5,No precision flag
+Household wealth quintile,Middle,"Penta1 received, Penta3 not received",12-23 months,1168,16.8,14.3,19.7,No precision flag
+Household wealth quintile,Middle,Penta1 and Penta3 received,12-23 months,1168,57.4,53.5,61.3,No precision flag
+Household wealth quintile,Fourth,Zero-dose (no Penta1),12-23 months,886,16.4,13.0,20.6,No precision flag
+Household wealth quintile,Fourth,"Penta1 received, Penta3 not received",12-23 months,886,13.0,10.1,16.7,No precision flag
+Household wealth quintile,Fourth,Penta1 and Penta3 received,12-23 months,886,70.5,65.7,74.9,No precision flag
+Household wealth quintile,Richest,Zero-dose (no Penta1),12-23 months,638,6.8,4.7,9.7,No precision flag
+Household wealth quintile,Richest,"Penta1 received, Penta3 not received",12-23 months,638,8.6,6.4,11.6,No precision flag
+Household wealth quintile,Richest,Penta1 and Penta3 received,12-23 months,638,84.6,80.4,87.9,No precision flag
+Mother's/caretaker's education,No education,Zero-dose (no Penta1),12-23 months,2246,50.5,47.2,53.8,No precision flag
+Mother's/caretaker's education,No education,"Penta1 received, Penta3 not received",12-23 months,2246,13.4,11.6,15.5,No precision flag
+Mother's/caretaker's education,No education,Penta1 and Penta3 received,12-23 months,2246,36.1,33.2,39.2,No precision flag
+Mother's/caretaker's education,Primary,Zero-dose (no Penta1),12-23 months,895,30.8,26.5,35.5,No precision flag
+Mother's/caretaker's education,Primary,"Penta1 received, Penta3 not received",12-23 months,895,17.1,13.8,21.1,No precision flag
+Mother's/caretaker's education,Primary,Penta1 and Penta3 received,12-23 months,895,52.0,47.1,57.0,No precision flag
+Mother's/caretaker's education,Junior secondary,Zero-dose (no Penta1),12-23 months,445,24.2,19.0,30.2,No precision flag
+Mother's/caretaker's education,Junior secondary,"Penta1 received, Penta3 not received",12-23 months,445,14.5,10.9,18.9,No precision flag
+Mother's/caretaker's education,Junior secondary,Penta1 and Penta3 received,12-23 months,445,61.4,55.2,67.2,No precision flag
+Mother's/caretaker's education,Senior secondary,Zero-dose (no Penta1),12-23 months,1522,12.4,10.1,15.2,No precision flag
+Mother's/caretaker's education,Senior secondary,"Penta1 received, Penta3 not received",12-23 months,1522,14.8,12.6,17.4,No precision flag
+Mother's/caretaker's education,Senior secondary,Penta1 and Penta3 received,12-23 months,1522,72.8,69.3,76.0,No precision flag
+Mother's/caretaker's education,Higher/tertiary,Zero-dose (no Penta1),12-23 months,472,3.5,2.2,5.7,No precision flag
+Mother's/caretaker's education,Higher/tertiary,"Penta1 received, Penta3 not received",12-23 months,472,7.5,5.2,10.9,No precision flag
+Mother's/caretaker's education,Higher/tertiary,Penta1 and Penta3 received,12-23 months,472,88.9,84.7,92.1,No precision flag
+Mother's/caretaker's education,Missing/DK,Zero-dose (no Penta1),12-23 months,<25,,,,Suppressed (fewer than 25 children)
+Mother's/caretaker's education,Missing/DK,"Penta1 received, Penta3 not received",12-23 months,<25,,,,Suppressed (fewer than 25 children)
+Mother's/caretaker's education,Missing/DK,Penta1 and Penta3 received,12-23 months,<25,,,,Suppressed (fewer than 25 children)

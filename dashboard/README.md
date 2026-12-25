@@ -29,9 +29,35 @@ A seven-page Power BI report built on a star-schema data model:
 
 Details of every page: [page_guide.md](page_guide.md).
 
-## Screenshots and interactive version
-- **Status:** these are **not yet included**. The pages display derived estimates from the survey, and permission to publish derived results is awaiting the data provider's written clarification.
-- **When cleared:** screenshots of all seven actual pages, and, if technically and legally possible, an interactive version, will be added here.
-
 ## Quality assurance
 Every displayed value was reconciled automatically against the validated outputs. A final report-wide QA found no failures. See [quality assurance](../docs/08_quality_assurance.md).
+
+## Screenshots
+These are the seven actual dashboard pages, exported from Power BI. Open an image to see it at full size.
+- **2021 data:** the results are not current coverage.
+- **Independent analysis:** this is not an official NBS or UNICEF product.
+- **Document names on page 6:** these refer to internal project files. The public equivalents are in [docs/](../docs/04_methodology.md).
+- **Interactive version:** not included.
+
+### Page 1: Executive Overview
+![Page 1: Executive Overview. National headline indicators with 95% confidence intervals, a chart of five vaccines and the vaccination pathway table](screenshots/page1_executive_overview.png)
+
+### Page 2: National Immunisation Coverage
+![Page 2: National Immunisation Coverage. Coverage of every antigen by age group, with a table comparing each estimate with the published survey value](screenshots/page2_national_coverage.png)
+
+### Page 3: Zero-Dose and Dropout
+![Page 3: Zero-Dose and Dropout. Zero-dose and dropout estimates with their sensitivity analyses, denominators and definitions](screenshots/page3_zero_dose_and_dropout.png)
+
+### Page 4: Geographical Equity (zero-dose selected)
+![Page 4: Geographical Equity (zero-dose selected). Zero-dose by geopolitical zone, by urban and rural residence, and for all states in alphabetical order](screenshots/page4_geographical_equity.png)
+
+### Page 5: Socioeconomic Equity (zero-dose selected)
+![Page 5: Socioeconomic Equity (zero-dose selected). Zero-dose by household wealth quintile and by mother's or caretaker's education, with tests of the gaps](screenshots/page5_socioeconomic_equity.png)
+
+### Page 6: Methods, Data Quality and Limitations
+![Page 6: Methods, Data Quality and Limitations. Text sections on methods, definitions, data quality and limitations](screenshots/page6_methods_and_limitations.png)
+
+### Page 7: State Profile (Abia, the first state alphabetically)
+![Page 7: State Profile (Abia, the first state alphabetically). Five immunisation indicators for Abia State with confidence intervals and precision warnings](screenshots/page7_state_profile_abia.png)
+
+**Source:** Nigeria MICS6/NICS 2021 (NBS and UNICEF); analysis by Fortune Ireotoi. See [references](../references/README.md).

@@ -1,0 +1,76 @@
+indicator,dimension,group_a,group_b,group_a_pct,group_b_pct,difference_pp,ci95_lower_pp,ci95_upper_pp,tests_in_family,holm_adjusted_p,result
+Penta1 coverage,Zone,North Central,North East,75.2,58.7,16.5,9.0,24.0,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North Central,North West,75.2,55.5,19.7,13.3,26.1,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North Central,South East,75.2,93.1,-17.8,-25.1,-10.6,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North Central,South South,75.2,87.1,-11.9,-18.2,-5.6,75,0.007,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North Central,South West,75.2,82.8,-7.6,-14.3,-0.9,75,0.473,Not significant
+Penta1 coverage,Zone,North East,North West,58.7,55.5,3.2,-3.7,10.2,75,1.000,Not significant
+Penta1 coverage,Zone,North East,South East,58.7,93.1,-34.3,-42.0,-26.6,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North East,South South,58.7,87.1,-28.4,-35.2,-21.6,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North East,South West,58.7,82.8,-24.1,-31.3,-16.9,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North West,South East,55.5,93.1,-37.5,-44.2,-30.9,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North West,South South,55.5,87.1,-31.6,-37.3,-26.0,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,North West,South West,55.5,82.8,-27.3,-33.4,-21.2,75,<0.001,Significant (Holm-adjusted)
+Penta1 coverage,Zone,South East,South South,93.1,87.1,5.9,-0.6,12.5,75,1.000,Not significant
+Penta1 coverage,Zone,South East,South West,93.1,82.8,10.2,3.3,17.2,75,0.099,Not robust - not a confirmed difference
+Penta1 coverage,Zone,South South,South West,87.1,82.8,4.3,-1.7,10.3,75,1.000,Not significant
+Penta3 coverage,Zone,North Central,North East,57.2,41.7,15.5,8.6,22.4,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North Central,North West,57.2,42.9,14.3,8.1,20.4,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North Central,South East,57.2,86.3,-29.1,-37.3,-20.9,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North Central,South South,57.2,75.2,-18.0,-24.8,-11.3,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North Central,South West,57.2,69.3,-12.1,-19.0,-5.2,75,0.018,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North East,North West,41.7,42.9,-1.2,-7.7,5.2,75,1.000,Not significant
+Penta3 coverage,Zone,North East,South East,41.7,86.3,-44.6,-52.9,-36.2,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North East,South South,41.7,75.2,-33.5,-40.5,-26.5,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North East,South West,41.7,69.3,-27.6,-34.7,-20.5,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North West,South East,42.9,86.3,-43.3,-51.1,-35.6,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North West,South South,42.9,75.2,-32.3,-38.5,-26.1,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,North West,South West,42.9,69.3,-26.3,-32.7,-20.0,75,<0.001,Significant (Holm-adjusted)
+Penta3 coverage,Zone,South East,South South,86.3,75.2,11.1,2.8,19.3,75,0.184,Not robust - not a confirmed difference
+Penta3 coverage,Zone,South East,South West,86.3,69.3,17.0,8.7,25.3,75,0.002,Significant (Holm-adjusted)
+Penta3 coverage,Zone,South South,South West,75.2,69.3,5.9,-1.0,12.9,75,1.000,Not significant
+MCV1 coverage,Zone,North Central,North East,65.8,46.4,19.5,13.0,25.9,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North Central,North West,65.8,46.7,19.1,13.3,24.9,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North Central,South East,65.8,78.6,-12.8,-22.5,-3.1,75,0.200,Not robust - not a confirmed difference
+MCV1 coverage,Zone,North Central,South South,65.8,77.2,-11.4,-18.0,-4.8,75,0.021,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North Central,South West,65.8,74.3,-8.4,-14.6,-2.3,75,0.161,Not robust - not a confirmed difference
+MCV1 coverage,Zone,North East,North West,46.4,46.7,-0.4,-6.6,5.9,75,1.000,Not significant
+MCV1 coverage,Zone,North East,South East,46.4,78.6,-32.3,-42.2,-22.3,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North East,South South,46.4,77.2,-30.9,-37.8,-23.9,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North East,South West,46.4,74.3,-27.9,-34.5,-21.4,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North West,South East,46.7,78.6,-31.9,-41.5,-22.4,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North West,South South,46.7,77.2,-30.5,-36.9,-24.1,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,North West,South West,46.7,74.3,-27.6,-33.5,-21.6,75,<0.001,Significant (Holm-adjusted)
+MCV1 coverage,Zone,South East,South South,78.6,77.2,1.4,-8.6,11.5,75,1.000,Not significant
+MCV1 coverage,Zone,South East,South West,78.6,74.3,4.4,-5.4,14.1,75,1.000,Not significant
+MCV1 coverage,Zone,South South,South West,77.2,74.3,2.9,-3.8,9.6,75,1.000,Not significant
+Zero-dose prevalence,Zone,North Central,North East,24.8,41.3,-16.5,-24.0,-9.0,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North Central,North West,24.8,44.5,-19.7,-26.1,-13.3,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North Central,South East,24.8,6.9,17.8,10.6,25.1,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North Central,South South,24.8,12.9,11.9,5.6,18.2,75,0.007,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North Central,South West,24.8,17.2,7.6,0.9,14.3,75,0.473,Not significant
+Zero-dose prevalence,Zone,North East,North West,41.3,44.5,-3.2,-10.2,3.7,75,1.000,Not significant
+Zero-dose prevalence,Zone,North East,South East,41.3,6.9,34.3,26.6,42.0,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North East,South South,41.3,12.9,28.4,21.6,35.2,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North East,South West,41.3,17.2,24.1,16.9,31.3,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North West,South East,44.5,6.9,37.5,30.9,44.2,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North West,South South,44.5,12.9,31.6,26.0,37.3,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,North West,South West,44.5,17.2,27.3,21.2,33.4,75,<0.001,Significant (Holm-adjusted)
+Zero-dose prevalence,Zone,South East,South South,6.9,12.9,-5.9,-12.5,0.6,75,1.000,Not significant
+Zero-dose prevalence,Zone,South East,South West,6.9,17.2,-10.2,-17.2,-3.3,75,0.099,Not robust - not a confirmed difference
+Zero-dose prevalence,Zone,South South,South West,12.9,17.2,-4.3,-10.3,1.7,75,1.000,Not significant
+Penta1-to-Penta3 dropout,Zone,North Central,North East,24.2,29.0,-4.8,-11.2,1.6,75,1.000,Not significant
+Penta1-to-Penta3 dropout,Zone,North Central,North West,24.2,22.6,1.6,-3.7,6.9,75,1.000,Not significant
+Penta1-to-Penta3 dropout,Zone,North Central,South East,24.2,7.3,16.9,11.5,22.4,75,<0.001,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,North Central,South South,24.2,13.7,10.6,5.3,15.8,75,0.003,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,North Central,South West,24.2,16.4,7.9,2.7,13.0,75,0.077,Not robust - not a confirmed difference
+Penta1-to-Penta3 dropout,Zone,North East,North West,29.0,22.6,6.4,-0.1,12.8,75,0.868,Not significant
+Penta1-to-Penta3 dropout,Zone,North East,South East,29.0,7.3,21.7,15.1,28.3,75,<0.001,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,North East,South South,29.0,13.7,15.3,8.9,21.7,75,<0.001,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,North East,South West,29.0,16.4,12.6,6.3,19.0,75,0.003,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,North West,South East,22.6,7.3,15.4,9.8,20.9,75,<0.001,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,North West,South South,22.6,13.7,9.0,3.7,14.3,75,0.025,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,North West,South West,22.6,16.4,6.3,1.0,11.5,75,0.381,Not significant
+Penta1-to-Penta3 dropout,Zone,South East,South South,7.3,13.7,-6.4,-11.8,-1.0,75,0.402,Not significant
+Penta1-to-Penta3 dropout,Zone,South East,South West,7.3,16.4,-9.1,-14.5,-3.7,75,0.026,Significant (Holm-adjusted)
+Penta1-to-Penta3 dropout,Zone,South South,South West,13.7,16.4,-2.7,-7.8,2.5,75,1.000,Not significant

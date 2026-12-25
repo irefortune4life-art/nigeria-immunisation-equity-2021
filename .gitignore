@@ -11,11 +11,12 @@ data_raw/
 data_work/
 data_working/
 
-# --- Derived results awaiting publication permission ---
+# --- Full analysis outputs: only the reviewed aggregate tables in results/tables are published ---
 outputs/
 *.xlsx
 *.xls
 *.csv
+!results/tables/*.csv
 
 # --- Power BI local and cached content ---
 *.pbix

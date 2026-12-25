@@ -1,0 +1,6 @@
+indicator,analysis,age_group,denominator,unweighted_n,estimate_pct,se_pp,ci95_lower_pct,ci95_upper_pct,precision_status
+Zero-dose prevalence,Primary,12-23 months,All children aged 12-23 months,5582,29.7,1.14,27.5,32.0,No precision flag
+Zero-dose prevalence,Sensitivity S1: unknown status excluded,12-23 months,Children aged 12-23 months with known Penta1 status,5493,28.8,1.14,26.6,31.1,No precision flag
+Zero-dose prevalence,Sensitivity S2: children 24-35 months,24-35 months,All children aged 24-35 months,6139,27.7,1.06,25.7,29.8,No precision flag
+Penta1-to-Penta3 dropout,Primary,12-23 months,Children aged 12-23 months who received Penta1,3963,19.6,0.92,17.8,21.4,No precision flag
+Penta1-to-Penta3 dropout,Sensitivity: WHO coverage formula,12-23 months,Ratio of coverage estimates (no single denominator),,19.5,,,,Point estimate only (no CI)

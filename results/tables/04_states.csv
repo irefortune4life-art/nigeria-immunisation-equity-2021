@@ -1,0 +1,186 @@
+indicator,state,zone,age_group,denominator,unweighted_n,estimate_pct,se_pp,ci95_lower_pct,ci95_upper_pct,precision_status
+Penta1 coverage,Abia,South East,12-23 months,All children aged 12-23 months,92,88.2,4.20,76.8,94.4,No precision flag
+Penta1 coverage,Adamawa,North East,12-23 months,All children aged 12-23 months,200,75.0,4.33,65.4,82.6,No precision flag
+Penta1 coverage,Akwa Ibom,South South,12-23 months,All children aged 12-23 months,144,86.2,4.25,75.3,92.7,No precision flag
+Penta1 coverage,Anambra,South East,12-23 months,All children aged 12-23 months,85,82.9,12.30,45.6,96.6,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta1 coverage,Bauchi,North East,12-23 months,All children aged 12-23 months,208,42.3,6.79,29.6,56.2,No precision flag
+Penta1 coverage,Bayelsa,South South,12-23 months,All children aged 12-23 months,112,77.5,5.71,64.0,86.9,No precision flag
+Penta1 coverage,Benue,North Central,12-23 months,All children aged 12-23 months,174,80.8,6.37,64.8,90.5,No precision flag
+Penta1 coverage,Borno,North East,12-23 months,All children aged 12-23 months,227,57.9,7.54,42.6,71.9,No precision flag
+Penta1 coverage,Cross River,South South,12-23 months,All children aged 12-23 months,63,93.1,5.68,69.0,98.8,Interpret with caution: effective sample below 50
+Penta1 coverage,Delta,South South,12-23 months,All children aged 12-23 months,97,81.0,6.32,65.1,90.7,No precision flag
+Penta1 coverage,Ebonyi,South East,12-23 months,All children aged 12-23 months,116,99.1,0.63,96.3,99.8,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta1 coverage,Edo,South South,12-23 months,All children aged 12-23 months,82,92.2,4.24,78.1,97.5,No precision flag
+Penta1 coverage,Ekiti,South West,12-23 months,All children aged 12-23 months,63,95.5,3.56,79.5,99.2,No precision flag
+Penta1 coverage,Enugu,South East,12-23 months,All children aged 12-23 months,93,98.5,0.82,95.5,99.5,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta1 coverage,Gombe,North East,12-23 months,All children aged 12-23 months,200,54.2,5.47,43.2,64.9,No precision flag
+Penta1 coverage,Imo,South East,12-23 months,All children aged 12-23 months,76,94.1,3.35,82.5,98.2,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta1 coverage,Jigawa,North West,12-23 months,All children aged 12-23 months,236,61.4,4.14,52.9,69.4,No precision flag
+Penta1 coverage,Kaduna,North West,12-23 months,All children aged 12-23 months,223,72.6,4.76,62.1,81.0,No precision flag
+Penta1 coverage,Kano,North West,12-23 months,All children aged 12-23 months,228,54.9,4.92,45.0,64.5,No precision flag
+Penta1 coverage,Katsina,North West,12-23 months,All children aged 12-23 months,230,53.0,5.50,41.9,63.7,No precision flag
+Penta1 coverage,Kebbi,North West,12-23 months,All children aged 12-23 months,222,59.5,4.69,49.8,68.5,No precision flag
+Penta1 coverage,Kogi,North Central,12-23 months,All children aged 12-23 months,135,86.2,4.43,74.7,92.9,No precision flag
+Penta1 coverage,Kwara,North Central,12-23 months,All children aged 12-23 months,166,66.3,9.53,45.6,82.2,No precision flag
+Penta1 coverage,Lagos,South West,12-23 months,All children aged 12-23 months,156,92.4,2.37,86.1,96.0,No precision flag
+Penta1 coverage,Nasarawa,North Central,12-23 months,All children aged 12-23 months,190,71.9,5.01,60.9,80.8,No precision flag
+Penta1 coverage,Niger,North Central,12-23 months,All children aged 12-23 months,208,62.1,5.60,50.4,72.6,No precision flag
+Penta1 coverage,Ogun,South West,12-23 months,All children aged 12-23 months,119,66.7,7.73,49.8,80.1,No precision flag
+Penta1 coverage,Ondo,South West,12-23 months,All children aged 12-23 months,117,73.4,7.16,56.9,85.2,No precision flag
+Penta1 coverage,Osun,South West,12-23 months,All children aged 12-23 months,99,91.4,2.50,84.9,95.3,No precision flag
+Penta1 coverage,Oyo,South West,12-23 months,All children aged 12-23 months,108,75.6,5.70,62.5,85.2,No precision flag
+Penta1 coverage,Plateau,North Central,12-23 months,All children aged 12-23 months,170,80.0,4.66,69.1,87.8,No precision flag
+Penta1 coverage,Rivers,South South,12-23 months,All children aged 12-23 months,97,89.6,3.25,81.1,94.6,No precision flag
+Penta1 coverage,Sokoto,North West,12-23 months,All children aged 12-23 months,128,28.8,5.94,18.4,42.1,No precision flag
+Penta1 coverage,Taraba,North East,12-23 months,All children aged 12-23 months,155,71.5,5.08,60.3,80.5,No precision flag
+Penta1 coverage,Yobe,North East,12-23 months,All children aged 12-23 months,295,73.8,5.65,61.1,83.5,No precision flag
+Penta1 coverage,Zamfara,North West,12-23 months,All children aged 12-23 months,167,45.0,4.99,35.2,55.1,No precision flag
+Penta1 coverage,FCT,North Central,12-23 months,All children aged 12-23 months,101,90.5,4.01,78.7,96.1,No precision flag
+Penta3 coverage,Abia,South East,12-23 months,All children aged 12-23 months,92,75.0,5.11,63.3,83.8,No precision flag
+Penta3 coverage,Adamawa,North East,12-23 months,All children aged 12-23 months,200,53.9,4.90,44.1,63.5,No precision flag
+Penta3 coverage,Akwa Ibom,South South,12-23 months,All children aged 12-23 months,144,73.1,5.65,60.5,82.9,No precision flag
+Penta3 coverage,Anambra,South East,12-23 months,All children aged 12-23 months,85,73.6,12.23,43.9,90.9,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta3 coverage,Bauchi,North East,12-23 months,All children aged 12-23 months,208,31.3,5.28,21.7,42.7,No precision flag
+Penta3 coverage,Bayelsa,South South,12-23 months,All children aged 12-23 months,112,70.2,5.71,57.6,80.4,No precision flag
+Penta3 coverage,Benue,North Central,12-23 months,All children aged 12-23 months,174,62.8,4.97,52.4,72.1,No precision flag
+Penta3 coverage,Borno,North East,12-23 months,All children aged 12-23 months,227,30.1,5.29,20.7,41.6,No precision flag
+Penta3 coverage,Cross River,South South,12-23 months,All children aged 12-23 months,63,75.0,5.61,61.9,84.7,Interpret with caution: effective sample below 50
+Penta3 coverage,Delta,South South,12-23 months,All children aged 12-23 months,97,69.9,6.50,55.6,81.2,No precision flag
+Penta3 coverage,Ebonyi,South East,12-23 months,All children aged 12-23 months,116,98.7,0.87,95.0,99.7,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta3 coverage,Edo,South South,12-23 months,All children aged 12-23 months,82,82.7,5.27,69.4,91.0,No precision flag
+Penta3 coverage,Ekiti,South West,12-23 months,All children aged 12-23 months,63,84.9,4.84,72.2,92.4,No precision flag
+Penta3 coverage,Enugu,South East,12-23 months,All children aged 12-23 months,93,90.8,3.13,82.3,95.4,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta3 coverage,Gombe,North East,12-23 months,All children aged 12-23 months,200,38.0,6.08,26.7,50.7,No precision flag
+Penta3 coverage,Imo,South East,12-23 months,All children aged 12-23 months,76,88.8,5.16,73.5,95.8,Interpret with caution: effective sample below 50; concentrated sampling weights
+Penta3 coverage,Jigawa,North West,12-23 months,All children aged 12-23 months,236,48.8,4.92,39.1,58.6,No precision flag
+Penta3 coverage,Kaduna,North West,12-23 months,All children aged 12-23 months,223,60.3,5.67,48.6,70.9,No precision flag
+Penta3 coverage,Kano,North West,12-23 months,All children aged 12-23 months,228,42.4,4.48,33.7,51.6,No precision flag
+Penta3 coverage,Katsina,North West,12-23 months,All children aged 12-23 months,230,41.2,5.09,31.4,51.7,No precision flag
+Penta3 coverage,Kebbi,North West,12-23 months,All children aged 12-23 months,222,55.1,4.82,45.4,64.5,No precision flag
+Penta3 coverage,Kogi,North Central,12-23 months,All children aged 12-23 months,135,63.2,5.20,52.3,72.9,No precision flag
+Penta3 coverage,Kwara,North Central,12-23 months,All children aged 12-23 months,166,55.1,8.78,37.7,71.4,No precision flag
+Penta3 coverage,Lagos,South West,12-23 months,All children aged 12-23 months,156,84.7,3.17,77.2,90.0,No precision flag
+Penta3 coverage,Nasarawa,North Central,12-23 months,All children aged 12-23 months,190,54.0,5.18,43.6,64.1,No precision flag
+Penta3 coverage,Niger,North Central,12-23 months,All children aged 12-23 months,208,39.4,5.56,28.9,50.9,No precision flag
+Penta3 coverage,Ogun,South West,12-23 months,All children aged 12-23 months,119,41.3,5.89,30.1,53.4,No precision flag
+Penta3 coverage,Ondo,South West,12-23 months,All children aged 12-23 months,117,62.6,7.51,46.8,76.1,No precision flag
+Penta3 coverage,Osun,South West,12-23 months,All children aged 12-23 months,99,81.5,4.35,71.2,88.7,No precision flag
+Penta3 coverage,Oyo,South West,12-23 months,All children aged 12-23 months,108,56.9,6.03,44.6,68.4,No precision flag
+Penta3 coverage,Plateau,North Central,12-23 months,All children aged 12-23 months,170,65.4,5.69,53.3,75.8,No precision flag
+Penta3 coverage,Rivers,South South,12-23 months,All children aged 12-23 months,97,78.1,4.89,66.7,86.3,No precision flag
+Penta3 coverage,Sokoto,North West,12-23 months,All children aged 12-23 months,128,11.5,3.42,6.2,20.4,No precision flag
+Penta3 coverage,Taraba,North East,12-23 months,All children aged 12-23 months,155,52.4,4.96,42.4,62.2,No precision flag
+Penta3 coverage,Yobe,North East,12-23 months,All children aged 12-23 months,295,64.2,6.65,50.1,76.2,No precision flag
+Penta3 coverage,Zamfara,North West,12-23 months,All children aged 12-23 months,167,24.8,3.78,18.0,33.2,No precision flag
+Penta3 coverage,FCT,North Central,12-23 months,All children aged 12-23 months,101,79.6,5.77,65.5,88.9,No precision flag
+MCV1 coverage,Abia,South East,12-23 months,All children aged 12-23 months,92,74.9,5.74,61.7,84.7,No precision flag
+MCV1 coverage,Adamawa,North East,12-23 months,All children aged 12-23 months,200,61.3,4.47,52.0,69.8,No precision flag
+MCV1 coverage,Akwa Ibom,South South,12-23 months,All children aged 12-23 months,144,72.0,6.22,58.0,82.7,No precision flag
+MCV1 coverage,Anambra,South East,12-23 months,All children aged 12-23 months,85,67.1,11.31,42.0,85.1,Interpret with caution: effective sample below 50; concentrated sampling weights
+MCV1 coverage,Bauchi,North East,12-23 months,All children aged 12-23 months,208,30.8,4.57,22.5,40.7,No precision flag
+MCV1 coverage,Bayelsa,South South,12-23 months,All children aged 12-23 months,112,66.4,5.80,53.9,77.0,No precision flag
+MCV1 coverage,Benue,North Central,12-23 months,All children aged 12-23 months,174,68.0,5.29,56.6,77.6,No precision flag
+MCV1 coverage,Borno,North East,12-23 months,All children aged 12-23 months,227,38.7,6.82,26.2,52.8,No precision flag
+MCV1 coverage,Cross River,South South,12-23 months,All children aged 12-23 months,63,79.6,8.33,57.8,91.7,Interpret with caution: effective sample below 50
+MCV1 coverage,Delta,South South,12-23 months,All children aged 12-23 months,97,73.2,6.46,58.5,84.1,No precision flag
+MCV1 coverage,Ebonyi,South East,12-23 months,All children aged 12-23 months,116,92.3,6.11,67.8,98.6,Interpret with caution: effective sample below 50; concentrated sampling weights
+MCV1 coverage,Edo,South South,12-23 months,All children aged 12-23 months,82,79.8,5.50,66.4,88.7,No precision flag
+MCV1 coverage,Ekiti,South West,12-23 months,All children aged 12-23 months,63,94.5,3.52,81.2,98.5,No precision flag
+MCV1 coverage,Enugu,South East,12-23 months,All children aged 12-23 months,93,79.6,7.85,59.6,91.1,Interpret with caution: effective sample below 50; concentrated sampling weights
+MCV1 coverage,Gombe,North East,12-23 months,All children aged 12-23 months,200,36.7,5.55,26.4,48.4,No precision flag
+MCV1 coverage,Imo,South East,12-23 months,All children aged 12-23 months,76,75.3,8.68,54.3,88.7,Interpret with caution: effective sample below 50; concentrated sampling weights
+MCV1 coverage,Jigawa,North West,12-23 months,All children aged 12-23 months,236,55.9,4.42,47.0,64.5,No precision flag
+MCV1 coverage,Kaduna,North West,12-23 months,All children aged 12-23 months,223,56.7,5.38,45.8,67.1,No precision flag
+MCV1 coverage,Kano,North West,12-23 months,All children aged 12-23 months,228,40.5,4.96,31.0,50.7,No precision flag
+MCV1 coverage,Katsina,North West,12-23 months,All children aged 12-23 months,230,43.7,4.71,34.6,53.3,No precision flag
+MCV1 coverage,Kebbi,North West,12-23 months,All children aged 12-23 months,222,63.2,3.79,55.3,70.4,No precision flag
+MCV1 coverage,Kogi,North Central,12-23 months,All children aged 12-23 months,135,72.3,4.14,63.3,79.8,No precision flag
+MCV1 coverage,Kwara,North Central,12-23 months,All children aged 12-23 months,166,64.2,6.88,49.7,76.6,No precision flag
+MCV1 coverage,Lagos,South West,12-23 months,All children aged 12-23 months,156,86.3,2.89,79.5,91.1,No precision flag
+MCV1 coverage,Nasarawa,North Central,12-23 months,All children aged 12-23 months,190,56.6,5.18,46.1,66.6,No precision flag
+MCV1 coverage,Niger,North Central,12-23 months,All children aged 12-23 months,208,54.6,4.87,44.7,64.1,No precision flag
+MCV1 coverage,Ogun,South West,12-23 months,All children aged 12-23 months,119,56.0,5.89,44.0,67.3,No precision flag
+MCV1 coverage,Ondo,South West,12-23 months,All children aged 12-23 months,117,66.0,6.63,51.8,77.8,No precision flag
+MCV1 coverage,Osun,South West,12-23 months,All children aged 12-23 months,99,80.4,4.68,69.3,88.2,No precision flag
+MCV1 coverage,Oyo,South West,12-23 months,All children aged 12-23 months,108,61.1,6.72,47.1,73.5,No precision flag
+MCV1 coverage,Plateau,North Central,12-23 months,All children aged 12-23 months,170,70.3,4.96,59.5,79.2,No precision flag
+MCV1 coverage,Rivers,South South,12-23 months,All children aged 12-23 months,97,84.6,4.22,74.1,91.3,No precision flag
+MCV1 coverage,Sokoto,North West,12-23 months,All children aged 12-23 months,128,19.1,5.52,10.3,32.8,No precision flag
+MCV1 coverage,Taraba,North East,12-23 months,All children aged 12-23 months,155,65.4,3.91,57.1,72.8,No precision flag
+MCV1 coverage,Yobe,North East,12-23 months,All children aged 12-23 months,295,71.3,4.89,60.6,80.1,No precision flag
+MCV1 coverage,Zamfara,North West,12-23 months,All children aged 12-23 months,167,46.0,5.29,35.6,56.7,No precision flag
+MCV1 coverage,FCT,North Central,12-23 months,All children aged 12-23 months,101,89.5,3.64,79.6,94.9,No precision flag
+Zero-dose prevalence,Abia,South East,12-23 months,All children aged 12-23 months,92,11.8,4.20,5.6,23.2,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Adamawa,North East,12-23 months,All children aged 12-23 months,200,25.0,4.33,17.4,34.6,No precision flag
+Zero-dose prevalence,Akwa Ibom,South South,12-23 months,All children aged 12-23 months,144,13.8,4.25,7.3,24.7,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Anambra,South East,12-23 months,All children aged 12-23 months,85,17.1,12.30,3.4,54.4,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Zero-dose prevalence,Bauchi,North East,12-23 months,All children aged 12-23 months,208,57.7,6.79,43.8,70.4,No precision flag
+Zero-dose prevalence,Bayelsa,South South,12-23 months,All children aged 12-23 months,112,22.5,5.71,13.1,36.0,No precision flag
+Zero-dose prevalence,Benue,North Central,12-23 months,All children aged 12-23 months,174,19.2,6.37,9.5,35.2,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Borno,North East,12-23 months,All children aged 12-23 months,227,42.1,7.54,28.1,57.4,No precision flag
+Zero-dose prevalence,Cross River,South South,12-23 months,All children aged 12-23 months,63,6.9,5.68,1.2,31.0,Interpret with caution: relative SE above 30%; effective sample below 50
+Zero-dose prevalence,Delta,South South,12-23 months,All children aged 12-23 months,97,19.0,6.32,9.3,34.9,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Ebonyi,South East,12-23 months,All children aged 12-23 months,116,0.9,0.63,0.2,3.7,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Zero-dose prevalence,Edo,South South,12-23 months,All children aged 12-23 months,82,7.8,4.24,2.5,21.9,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Ekiti,South West,12-23 months,All children aged 12-23 months,63,4.5,3.56,0.8,20.5,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Enugu,South East,12-23 months,All children aged 12-23 months,93,1.5,0.82,0.5,4.5,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Zero-dose prevalence,Gombe,North East,12-23 months,All children aged 12-23 months,200,45.8,5.47,35.1,56.8,No precision flag
+Zero-dose prevalence,Imo,South East,12-23 months,All children aged 12-23 months,76,5.9,3.35,1.8,17.5,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Zero-dose prevalence,Jigawa,North West,12-23 months,All children aged 12-23 months,236,38.6,4.14,30.6,47.1,No precision flag
+Zero-dose prevalence,Kaduna,North West,12-23 months,All children aged 12-23 months,223,27.4,4.76,19.0,37.9,No precision flag
+Zero-dose prevalence,Kano,North West,12-23 months,All children aged 12-23 months,228,45.1,4.92,35.5,55.0,No precision flag
+Zero-dose prevalence,Katsina,North West,12-23 months,All children aged 12-23 months,230,47.0,5.50,36.3,58.1,No precision flag
+Zero-dose prevalence,Kebbi,North West,12-23 months,All children aged 12-23 months,222,40.5,4.69,31.5,50.2,No precision flag
+Zero-dose prevalence,Kogi,North Central,12-23 months,All children aged 12-23 months,135,13.8,4.43,7.1,25.3,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Kwara,North Central,12-23 months,All children aged 12-23 months,166,33.7,9.53,17.8,54.4,No precision flag
+Zero-dose prevalence,Lagos,South West,12-23 months,All children aged 12-23 months,156,7.6,2.37,4.0,13.9,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Nasarawa,North Central,12-23 months,All children aged 12-23 months,190,28.1,5.01,19.2,39.1,No precision flag
+Zero-dose prevalence,Niger,North Central,12-23 months,All children aged 12-23 months,208,37.9,5.60,27.4,49.6,No precision flag
+Zero-dose prevalence,Ogun,South West,12-23 months,All children aged 12-23 months,119,33.3,7.73,19.9,50.2,No precision flag
+Zero-dose prevalence,Ondo,South West,12-23 months,All children aged 12-23 months,117,26.6,7.16,14.8,43.1,No precision flag
+Zero-dose prevalence,Osun,South West,12-23 months,All children aged 12-23 months,99,8.6,2.50,4.7,15.1,No precision flag
+Zero-dose prevalence,Oyo,South West,12-23 months,All children aged 12-23 months,108,24.4,5.70,14.8,37.5,No precision flag
+Zero-dose prevalence,Plateau,North Central,12-23 months,All children aged 12-23 months,170,20.0,4.66,12.2,30.9,No precision flag
+Zero-dose prevalence,Rivers,South South,12-23 months,All children aged 12-23 months,97,10.4,3.25,5.4,18.9,Interpret with caution: relative SE above 30%
+Zero-dose prevalence,Sokoto,North West,12-23 months,All children aged 12-23 months,128,71.2,5.94,57.9,81.6,No precision flag
+Zero-dose prevalence,Taraba,North East,12-23 months,All children aged 12-23 months,155,28.5,5.08,19.5,39.7,No precision flag
+Zero-dose prevalence,Yobe,North East,12-23 months,All children aged 12-23 months,295,26.2,5.65,16.5,38.9,No precision flag
+Zero-dose prevalence,Zamfara,North West,12-23 months,All children aged 12-23 months,167,55.0,4.99,44.9,64.8,No precision flag
+Zero-dose prevalence,FCT,North Central,12-23 months,All children aged 12-23 months,101,9.5,4.01,3.9,21.3,Interpret with caution: relative SE above 30%
+Penta1-to-Penta3 dropout,Abia,South East,12-23 months,Children aged 12-23 months who received Penta1,50+,15.0,4.55,7.9,26.7,Interpret with caution: relative SE above 30%
+Penta1-to-Penta3 dropout,Adamawa,North East,12-23 months,Children aged 12-23 months who received Penta1,50+,28.0,4.43,20.1,37.7,No precision flag
+Penta1-to-Penta3 dropout,Akwa Ibom,South South,12-23 months,Children aged 12-23 months who received Penta1,50+,15.1,4.22,8.4,25.6,No precision flag
+Penta1-to-Penta3 dropout,Anambra,South East,12-23 months,Children aged 12-23 months who received Penta1,50+,11.2,7.28,2.8,35.7,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Penta1-to-Penta3 dropout,Bauchi,North East,12-23 months,Children aged 12-23 months who received Penta1,50+,26.2,5.18,17.1,37.8,No precision flag
+Penta1-to-Penta3 dropout,Bayelsa,South South,12-23 months,Children aged 12-23 months who received Penta1,50+,9.3,3.53,4.2,19.2,Interpret with caution: relative SE above 30%
+Penta1-to-Penta3 dropout,Benue,North Central,12-23 months,Children aged 12-23 months who received Penta1,50+,23.3,3.39,17.2,30.7,No precision flag
+Penta1-to-Penta3 dropout,Borno,North East,12-23 months,Children aged 12-23 months who received Penta1,50+,48.0,7.25,34.1,62.3,No precision flag
+Penta1-to-Penta3 dropout,Cross River,South South,12-23 months,Children aged 12-23 months who received Penta1,50+,19.4,5.82,10.2,34.0,Interpret with caution: effective sample below 50
+Penta1-to-Penta3 dropout,Delta,South South,12-23 months,Children aged 12-23 months who received Penta1,50+,13.6,4.64,6.7,25.8,Interpret with caution: relative SE above 30%
+Penta1-to-Penta3 dropout,Ebonyi,South East,12-23 months,Children aged 12-23 months who received Penta1,50+,0.4,0.31,0.1,1.9,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Penta1-to-Penta3 dropout,Edo,South South,12-23 months,Children aged 12-23 months who received Penta1,50+,10.3,3.83,4.7,21.0,Interpret with caution: relative SE above 30%
+Penta1-to-Penta3 dropout,Ekiti,South West,12-23 months,Children aged 12-23 months who received Penta1,50+,11.2,3.99,5.2,22.2,Interpret with caution: relative SE above 30%; effective sample below 50
+Penta1-to-Penta3 dropout,Enugu,South East,12-23 months,Children aged 12-23 months who received Penta1,50+,7.9,3.10,3.5,16.8,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Penta1-to-Penta3 dropout,Gombe,North East,12-23 months,Children aged 12-23 months who received Penta1,50+,30.0,6.21,19.1,43.7,No precision flag
+Penta1-to-Penta3 dropout,Imo,South East,12-23 months,Children aged 12-23 months who received Penta1,50+,5.6,3.35,1.6,17.6,Interpret with caution: relative SE above 30%; effective sample below 50; concentrated sampling weights
+Penta1-to-Penta3 dropout,Jigawa,North West,12-23 months,Children aged 12-23 months who received Penta1,50+,20.6,6.12,10.9,35.5,No precision flag
+Penta1-to-Penta3 dropout,Kaduna,North West,12-23 months,Children aged 12-23 months who received Penta1,50+,16.9,4.11,10.2,26.8,No precision flag
+Penta1-to-Penta3 dropout,Kano,North West,12-23 months,Children aged 12-23 months who received Penta1,50+,22.8,4.07,15.6,32.0,No precision flag
+Penta1-to-Penta3 dropout,Katsina,North West,12-23 months,Children aged 12-23 months who received Penta1,50+,22.2,4.41,14.6,32.3,No precision flag
+Penta1-to-Penta3 dropout,Kebbi,North West,12-23 months,Children aged 12-23 months who received Penta1,50+,7.4,2.54,3.6,14.4,Interpret with caution: relative SE above 30%
+Penta1-to-Penta3 dropout,Kogi,North Central,12-23 months,Children aged 12-23 months who received Penta1,50+,26.7,5.21,17.6,38.3,No precision flag
+Penta1-to-Penta3 dropout,Kwara,North Central,12-23 months,Children aged 12-23 months who received Penta1,50+,16.8,4.18,10.0,26.9,No precision flag
+Penta1-to-Penta3 dropout,Lagos,South West,12-23 months,Children aged 12-23 months who received Penta1,50+,8.3,2.44,4.6,14.7,No precision flag
+Penta1-to-Penta3 dropout,Nasarawa,North Central,12-23 months,Children aged 12-23 months who received Penta1,50+,24.9,3.89,18.0,33.5,No precision flag
+Penta1-to-Penta3 dropout,Niger,North Central,12-23 months,Children aged 12-23 months who received Penta1,50+,36.6,5.61,26.2,48.5,No precision flag
+Penta1-to-Penta3 dropout,Ogun,South West,12-23 months,Children aged 12-23 months who received Penta1,50+,38.1,5.96,27.0,50.6,No precision flag
+Penta1-to-Penta3 dropout,Ondo,South West,12-23 months,Children aged 12-23 months who received Penta1,50+,14.7,3.67,8.8,23.7,No precision flag
+Penta1-to-Penta3 dropout,Osun,South West,12-23 months,Children aged 12-23 months who received Penta1,50+,10.8,3.92,5.1,21.5,Interpret with caution: relative SE above 30%
+Penta1-to-Penta3 dropout,Oyo,South West,12-23 months,Children aged 12-23 months who received Penta1,50+,24.8,4.53,16.8,34.9,No precision flag
+Penta1-to-Penta3 dropout,Plateau,North Central,12-23 months,Children aged 12-23 months who received Penta1,50+,18.3,4.23,11.3,28.3,No precision flag
+Penta1-to-Penta3 dropout,Rivers,South South,12-23 months,Children aged 12-23 months who received Penta1,50+,12.9,3.81,7.0,22.6,No precision flag
+Penta1-to-Penta3 dropout,Sokoto,North West,12-23 months,Children aged 12-23 months who received Penta1,25-49,60.1,7.36,44.7,73.7,Interpret with caution: based on 25-49 children; effective sample below 50
+Penta1-to-Penta3 dropout,Taraba,North East,12-23 months,Children aged 12-23 months who received Penta1,50+,26.7,4.44,18.7,36.5,No precision flag
+Penta1-to-Penta3 dropout,Yobe,North East,12-23 months,Children aged 12-23 months who received Penta1,50+,13.0,3.75,7.1,22.5,No precision flag
+Penta1-to-Penta3 dropout,Zamfara,North West,12-23 months,Children aged 12-23 months who received Penta1,50+,44.9,5.94,33.4,56.9,No precision flag
+Penta1-to-Penta3 dropout,FCT,North Central,12-23 months,Children aged 12-23 months who received Penta1,50+,12.1,5.74,4.4,29.1,Interpret with caution: relative SE above 30%

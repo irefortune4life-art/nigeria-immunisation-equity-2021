@@ -4,9 +4,15 @@
 
 *MICS/NICS: the Nigeria Multiple Indicator Cluster Survey / National Immunization Coverage Survey.*
 
-> **Status:** analysis and Power BI dashboard complete (2026). This repository is a public portfolio of the project's **methods, code and documentation**.
+> **Status:** analysis and Power BI dashboard complete (2026). This repository contains the project's **findings, dashboard screenshots, methods, code and documentation**.
 >
-> **No survey data are included.** Numerical results and dashboard images are withheld until the data provider confirms how derived results may be shared (see [Data access and permissions](#10-data-access-and-permissions)).
+> **No survey microdata are included.** Only aggregate estimates are published (see [Data access and permissions](#10-data-access-and-permissions)).
+>
+> **Independent analysis:** this is the author's own work, not an official product of the National Bureau of Statistics (NBS) or UNICEF.
+
+**In 2021, about three in ten Nigerian children aged 12–23 months (29.7%; 95% CI 27.5–32.0) were zero-dose.** Among those who started the pentavalent series, 19.6% (17.8–21.4) did not receive the third dose. [See the findings](results/README.md).
+
+[![Dashboard page 1, Executive Overview: Penta1 coverage 70.3%, Penta3 56.6%, MCV1 60.3%, zero-dose 29.7% and Penta1-to-Penta3 dropout 19.6%, with 95% confidence intervals](dashboard/screenshots/page1_executive_overview.png)](dashboard/README.md)
 
 ---
 
@@ -112,7 +118,8 @@ Nigeria: all **36 states and the Federal Capital Territory (FCT)**, grouped into
   - citation of the data in all reports and publications;
   - electronic copies of reports and publications to the data producers.
 - **Getting the data:** researchers can request the data themselves from the UNICEF MICS programme (https://mics.unicef.org).
-- **Derived results:** whether derived aggregate estimates, tables and dashboard images may be published in this portfolio is **awaiting written clarification** from the data provider. Until then, this repository contains **no numerical results and no dashboard images**.
+- **Derived results:** in December 2026 the UNICEF MICS programme confirmed in writing that publishing aggregate estimates derived from the microdata, including in a public portfolio, GitHub repository, interactive dashboard or social media, is consistent with the intended use of MICS data, provided that the terms of use are respected and the microdata are not redistributed. This is guidance on data use, not an endorsement of the analysis.
+- **Safeguards applied:** estimates from fewer than 25 children are suppressed, those from 25–49 children are flagged, and nothing here identifies an individual.
 
 Details: [docs/03_data_sources_and_permissions.md](docs/03_data_sources_and_permissions.md).
 
@@ -124,7 +131,7 @@ Details: [docs/03_data_sources_and_permissions.md](docs/03_data_sources_and_perm
 - **Vaccination evidence:** a vaccination card (dates or ticks) **or** the mother's/caretaker's report, following a coding specification written *before* any results were calculated.
 - **Comparisons:** design-based tests (Wald F tests for "are all groups equal?", t tests for pairs of groups), with **Holm adjustment** for multiple comparisons. Overlapping confidence intervals are **never** used as a test.
 - **Safeguards:**
-  - estimates from fewer than 25 children are suppressed;
+  - estimates from fewer than 25 children are suppressed, and those from 25–49 are flagged;
   - imprecise estimates are flagged;
   - states with unstable sampling weights carry warnings;
   - states are never ranked.
@@ -168,7 +175,7 @@ The dashboard is the project's main output. It has seven pages:
 
 See [dashboard/README.md](dashboard/README.md) and [dashboard/page_guide.md](dashboard/page_guide.md).
 
-**Screenshots and an interactive version will be added only after publication permission is confirmed.**
+**Screenshots of all seven pages** are in [dashboard/README.md](dashboard/README.md). The interactive file is not included.
 
 ## 15. Quality assurance
 - **Microdata integrity:** structural audit of all eight survey files against the official metadata; checksums verified at every stage; no record changed.
@@ -179,7 +186,29 @@ See [dashboard/README.md](dashboard/README.md) and [dashboard/page_guide.md](das
 Details: [docs/08_quality_assurance.md](docs/08_quality_assurance.md).
 
 ## 16. Findings
-Numerical findings are **withheld** until the data provider confirms that derived results may be published. The methods, definitions and dashboard design are documented in full.
+Children aged 12–23 months, 2021. Estimates are survey-weighted, with 95% confidence intervals in brackets.
+
+| National indicator | Estimate % (95% CI) |
+|---|---|
+| Penta1 coverage | 70.3 (68.0–72.5) |
+| Penta3 coverage | 56.6 (54.2–58.9) |
+| First measles dose (MCV1) coverage | 60.3 (58.1–62.5) |
+| **Zero-dose** | **29.7 (27.5–32.0)** |
+| **Penta1-to-Penta3 dropout**, among children who received Penta1 | **19.6 (17.8–21.4)** |
+
+**Zero-dose was unevenly distributed:**
+
+| Comparison | Zero-dose % | Difference, percentage points (95% CI) |
+|---|---|---|
+| No education vs higher education (mother or caretaker) | 50.5 vs 3.5 | 47.0 (43.2–50.7) |
+| Poorest vs richest households | 48.5 vs 6.8 | 41.7 (36.7–46.7) |
+| Rural vs urban | 37.5 vs 15.9 | 21.6 (17.3–25.9) |
+
+- **Zones:** zero-dose was 44.5% in the North West and 41.3% in the North East. Both were significantly higher than in each of the other four zones.
+- **Significance:** all the differences above remain significant after adjustment for multiple comparisons.
+- **Interpretation:** these are associations, not causes. The education, wealth and residence gaps overlap and were not tested against each other.
+
+**Full results:** [results/README.md](results/README.md), with zone, wealth, education and state tables and downloadable CSV files.
 
 ## 17. Limitations
 - **Timing:** the data describe 2021, not current coverage.
@@ -194,7 +223,7 @@ Details: [docs/09_limitations.md](docs/09_limitations.md).
 ## 18. Reproducibility
 - **What's here:** all approved analysis code is in [`src/`](src/README.md).
 - **What you need:** the MICS/NICS 2021 microdata, which you must request yourself from UNICEF MICS.
-- **Withheld scripts:** a small number of dashboard-building and validation scripts are withheld, because their text contains derived results.
+- **Scripts not included:** a small number of dashboard-building and validation scripts are not in this repository. See [reproducibility](docs/10_reproducibility.md).
 - **Published benchmark values:** scripts `13`, `14` and `16` contain values copied from the survey report's Table TC.1.1 (NBS & UNICEF, 2022, report page 172), used only to check the analysis against the published figures. They are cited in [src/README.md](src/README.md).
 
 Details: [docs/10_reproducibility.md](docs/10_reproducibility.md).
@@ -208,7 +237,8 @@ Details: [docs/10_reproducibility.md](docs/10_reproducibility.md).
 ```
 README.md                     this file
 docs/                         background, methods, definitions, workflow, QA, limitations, reproducibility
-dashboard/                    dashboard overview and page-by-page guide
+results/                      findings, with aggregate tables as CSV files
+dashboard/                    dashboard overview, screenshots and page-by-page guide
 src/analysis/                 data intake, benchmarking, validation and equity-analysis code
 src/dashboard/                dashboard data and QA code (subset; see src/README.md)
 references/                   bibliography and links (no third-party documents copied)
@@ -235,6 +265,7 @@ See [references/README.md](references/README.md).
 |---|---|
 | Analysis and validation | Complete |
 | Power BI dashboard (seven pages) | Complete, quality-assured and locked |
-| Public methods, code and documentation | This repository |
-| Numerical results, dashboard screenshots, interactive dashboard | Awaiting data-provider clarification |
+| Methods, code and documentation | Published here |
+| Findings, aggregate tables and dashboard screenshots | Published here |
+| Interactive dashboard | Not yet published |
 | Licence | Not yet chosen; until a licence is added, normal copyright applies |
